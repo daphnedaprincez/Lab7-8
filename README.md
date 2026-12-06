@@ -1,4 +1,4 @@
-# Lab 7 & 8: Campus Cafe
+# CCT360 Lab7-8: Campus Cafe
 
 A small menu page for a campus cafe, built with plain JavaScript and Bootstrap. Everything runs in the browser.
 
