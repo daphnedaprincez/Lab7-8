@@ -18,3 +18,15 @@ noteBtn.addEventListener("click", function () {
   noteBtn.textContent = isHidden ? "Show note" : "Hide note";
   noteBtn.setAttribute("aria-expanded", String(!isHidden));
 });
+
+// Dark mode button: switch the page between light and dark themes.
+const html = document.documentElement;
+const themeBtn = document.querySelector("#themeBtn");
+
+themeBtn.addEventListener("click", function () {
+  const isDark = html.getAttribute("data-bs-theme") === "dark";
+  const newTheme = isDark ? "light" : "dark";
+  html.setAttribute("data-bs-theme", newTheme);
+  themeBtn.textContent = newTheme === "dark" ? "Light mode" : "Dark mode";
+  themeBtn.setAttribute("aria-pressed", String(newTheme === "dark"));
+});
