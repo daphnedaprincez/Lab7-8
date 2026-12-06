@@ -32,10 +32,34 @@ show(`Age 30: ${ticketLabel(30)}`);
 show(`Age 70: ${ticketLabel(70)}`);
 
 
-// Task 3: Array of places
+// Task 3: Array - count the places, show the last one, then list them all.
+const places = ["Library", "Gym", "Student Centre", "Campus Cafe", "Art Gallery"];
+show(`Number of places: ${places.length}`);
+show(`Last place: ${places[places.length - 1]}`);
 
+for (const place of places) {
+  show(`Place: ${place}`);
+}
 
-// Task 4: Array of objects
+// Task 4: Objects - list each menu item with its price.
+const menu = [
+  { title: "Latte", category: "Drinks", price: 4 },
+  { title: "Muffin", category: "Snacks", price: 3 },
+  { title: "Veggie Wrap", category: "Meals", price: 9 },
+  { title: "Iced Tea", category: "Drinks", price: 2 }
+];
 
+for (const item of menu) {
+  show(`${item.title}: $${item.price}`);
+}
 
-// Task 5: Function with a loop (totalPrice)
+// Task 5: Function with a loop - add up the price of every item.
+function totalPrice(items) {
+  let total = 0;
+  for (const item of items) {
+    total = total + item.price;
+  }
+  return total;
+}
+
+show(`Total price: $${totalPrice(menu)}`);
