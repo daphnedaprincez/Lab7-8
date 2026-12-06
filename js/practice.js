@@ -31,7 +31,6 @@ show(`Age 8: ${ticketLabel(8)}`);
 show(`Age 30: ${ticketLabel(30)}`);
 show(`Age 70: ${ticketLabel(70)}`);
 
-
 // Task 3: Array - count the places, show the last one, then list them all.
 const places = ["Library", "Gym", "Student Centre", "Campus Cafe", "Art Gallery"];
 show(`Number of places: ${places.length}`);
