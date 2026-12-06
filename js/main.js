@@ -70,3 +70,20 @@ function renderCards(list) {
 }
 
 renderCards(items);
+
+// Save buttons: one listener on the list handles every card.
+const savedCount = document.querySelector("#savedCount");
+
+tourList.addEventListener("click", function (event) {
+  const button = event.target.closest(".save-btn");
+  if (!button) {
+    return;
+  }
+
+  button.classList.toggle("is-saved");
+  const isSaved = button.classList.contains("is-saved");
+  button.textContent = isSaved ? "Saved" : "Save";
+  button.setAttribute("aria-pressed", String(isSaved));
+
+  savedCount.textContent = tourList.querySelectorAll(".save-btn.is-saved").length;
+});
