@@ -9,5 +9,5 @@ const items = [
   { id: 6, title: "Chocolate Chip Cookie", category: "Snacks", price: 2 },
   { id: 7, title: "Veggie Wrap", category: "Meals", price: 9 },
   { id: 8, title: "Chicken Rice Bowl", category: "Meals", price: 12 },
-  { id: 9, title: "Tomato Soup", category: "Meals", price: 6.5 }
+  { id: 9, title: "Tomato Soup", category: "Meals", price: 7 }
 ];
