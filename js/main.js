@@ -8,10 +8,11 @@
 const pageTitle = document.querySelector("#pageTitle");
 pageTitle.textContent = "Campus Cafe: Today's Menu";
 
-// Hide note button: show or hide the welcome note.
+// Elements for the welcome note.
 const note = document.querySelector("#note");
 const noteBtn = document.querySelector("#noteBtn");
 
+// Hide note button: show or hide the welcome note.
 noteBtn.addEventListener("click", function () {
   note.classList.toggle("d-none");
   const isHidden = note.classList.contains("d-none");
@@ -19,14 +20,15 @@ noteBtn.addEventListener("click", function () {
   noteBtn.setAttribute("aria-expanded", String(!isHidden));
 });
 
-// Dark mode button: switch the page between light and dark themes.
-const html = document.documentElement;
+// The <html> element holds the theme, and the button switches it.
+const root = document.documentElement;
 const themeBtn = document.querySelector("#themeBtn");
 
+// Dark mode button: switch the page between light and dark themes.
 themeBtn.addEventListener("click", function () {
-  const isDark = html.getAttribute("data-bs-theme") === "dark";
+  const isDark = root.getAttribute("data-bs-theme") === "dark";
   const newTheme = isDark ? "light" : "dark";
-  html.setAttribute("data-bs-theme", newTheme);
+  root.setAttribute("data-bs-theme", newTheme);
   themeBtn.textContent = newTheme === "dark" ? "Light mode" : "Dark mode";
   themeBtn.setAttribute("aria-pressed", String(newTheme === "dark"));
 });
@@ -60,10 +62,11 @@ function cardHTML(item) {
   `;
 }
 
-// Draw every item from the array into the list.
+// Elements for the card list and the item count.
 const tourList = document.querySelector("#tourList");
 const count = document.querySelector("#count");
 
+// Draw every item from the array into the list.
 function renderCards(list) {
   tourList.innerHTML = list.map(cardHTML).join("");
   count.textContent = `Showing ${list.length} items`;
@@ -71,9 +74,10 @@ function renderCards(list) {
 
 renderCards(items);
 
-// Save buttons: one listener on the list handles every card.
+// Shows how many items are saved.
 const savedCount = document.querySelector("#savedCount");
 
+// Save buttons: one listener on the list handles every card.
 tourList.addEventListener("click", function (event) {
   const button = event.target.closest(".save-btn");
   if (!button) {
