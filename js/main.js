@@ -1,6 +1,8 @@
 // Lab 7 & 8: Campus Cafe page (index.html).
-// AI use: I used an AI assistant to help write and check this code.
-// I read through every line and can explain how each part works.
+// AI use: I used an AI assistant to help draft the code for Parts A to C,
+// following the Week 10 and 11 walkthroughs, and to test the pages in the
+// browser for console errors. I read through every line and can explain
+// how each part works.
 
 // PART B: CHANGE THE PAGE
 
